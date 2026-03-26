@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruv Karn | Software Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">&lt;Dhruv /&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="mobile-menu">
+        <div class="close-menu"><i class="fas fa-times"></i></div>
+        <ul>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#skills" class="mobile-link">Skills</a></li>
+            <li><a href="#projects" class="mobile-link">Projects</a></li>
+            <li><a href="#certificates" class="mobile-link">Certificates</a></li>
+            <li><a href="#resume" class="mobile-link">Resume</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="hero-content">
+                <p class="greeting">Hi, my name is</p>
+                <h1 class="name">Dhruv Karn.</h1>
+                <h2 class="roles">I am a <span class="typed-text"></span><span class="cursor">&nbsp;</span></h2>
+                <p class="summary">
+                    A dedicated Computer Science student and Software Developer specializing in 
+                    C++, Java, Python, and scalable cloud technologies. I build modern, 
+                    full-stack applications and AI-driven solutions.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="assets/Dhruvresume2025.pdf" download="Dhruv_Karn_Resume.pdf" class="btn btn-outline">Download Resume</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image reveal-right">
+                <div class="image-wrapper">
+                    <!-- Placeholder avatar from unavatar.io using github username or a professional illustration -->
+                    <img src="assets/profile.jpg" alt="Dhruv Karn" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I am currently pursuing my <strong>Bachelor of Technology in Computer Science and Engineering</strong> at 
+                        Lovely Professional University (Aug 2023 – Present). With a strong foundation in Logical Thinking and 
+                        Problem Solving, I am passionate about crafting robust software systems from end to end.
+                    </p>
+                    <p>
+                        Recently, I have been focused on leveraging Cloud Services (AWS) and integrating modern AI APIs to create 
+                        impactful projects, such as an AI-Powered Mental Health Interaction Chatbot and secure Cloud-Hosted Web Applications.
+                    </p>
+                    <div class="education-timeline">
+                        <h3>Education</h3>
+                        <div class="timeline-item">
+                            <i class="fas fa-graduation-cap timeline-icon"></i>
+                            <div class="timeline-content">
+                                <h4>B.Tech in Computer Science and Engineering</h4>
+                                <span>Lovely Professional University | Aug 2023 – Present</span>
+                                <p>CGPA: 6.29</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <i class="fas fa-school timeline-icon"></i>
+                            <div class="timeline-content">
+                                <h4>Intermediate (PCM)</h4>
+                                <span>DAV Public School | Mar 2022 – Feb 2023</span>
+                                <p>Percentage: 74%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-highlights">
+                    <div class="glass-card stat-card">
+                        <i class="fas fa-code stat-icon"></i>
+                        <h4>Active Coder</h4>
+                        <p>3-Star Silver Badge in C++ on HackerRank</p>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <i class="fas fa-cloud stat-icon"></i>
+                        <h4>Cloud Enthusiast</h4>
+                        <p>Hands-on experience with AWS Ecosystem</p>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <i class="fas fa-brain stat-icon"></i>
+                        <h4>Problem Solver</h4>
+                        <p>Strong algorithmic thinking</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section reveal">
+            <h2 class="section-title">Technical Expertise</h2>
+            <div class="skills-container">
+                <div class="skill-category glass-card">
+                    <h3 class="category-title"><i class="fas fa-terminal"></i> Programming</h3>
+                    <ul class="skill-list">
+                        <li>C++</li>
+                        <li>Java</li>
+                        <li>Python</li>
+                        <li>Shell Scripting</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-category glass-card">
+                    <h3 class="category-title"><i class="fab fa-aws"></i> Cloud / DevOps</h3>
+                    <ul class="skill-list">
+                        <li>AWS (EC2, S3, IAM, VPC, RDS)</li>
+                        <li>AWS CloudFront, CloudWatch, Lambda</li>
+                        <li>Docker</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <h3 class="category-title"><i class="fas fa-database"></i> Databases</h3>
+                    <ul class="skill-list">
+                        <li>MySQL</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <h3 class="category-title"><i class="fas fa-globe"></i> Web Development</h3>
+                    <ul class="skill-list">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category glass-card">
+                    <h3 class="category-title"><i class="fas fa-tools"></i> Tools & Platforms</h3>
+                    <ul class="skill-list">
+                        <li>Linux (Ubuntu)</li>
+                        <li>Git & GitHub</li>
+                        <li>VMware</li>
+                        <li>Vercel</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section reveal">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="far fa-folder-open folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://github.com/dhruvkarn64/aichatbot" target="_blank" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">AI-Powered Mental Health Interaction Chatbot</h3>
+                        <p class="project-desc">
+                            A full-stack website prototype featuring a responsive UI, mock payment functionality, and advanced conversational AI capabilities. 
+                            Deployed and fully tested on cloud servers.
+                        </p>
+                        <ul class="project-tech-list">
+                            <li>HTML/CSS/JS</li>
+                            <li>Gemini API</li>
+                            <li>Google AI</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="far fa-folder-open folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://spl-two.vercel.app/" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/dhruvkarn64/splitwise-clone" target="_blank" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Splitwise Clone (Expense Sharing System)</h3>
+                        <p class="project-desc">
+                            Developed a backend-based expense management application inspired by Splitwise that allows users to track shared expenses and split bills efficiently. The system supports group creation, expense addition, and automatic calculation of balances, enabling users to view dues and settle debts seamlessly. Focuses on clean architecture, database management, and real-world financial transaction handling.
+                        </p>
+                        <ul class="project-tech-list">
+                            <li>Node.js</li>
+                            <li>Express</li>
+                            <li>MySQL</li>
+                            <li>Vercel</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="far fa-folder-open folder-icon"></i>
+                            <div class="project-links">
+                                <a href="https://solecraft-ten.vercel.app/" target="_blank" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/dhruvkarn64/solecraft-server" target="_blank" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">SoleCraft Server (E-commerce Backend System)</h3>
+                        <p class="project-desc">
+                            Developed a scalable backend service for an e-commerce shoe platform that handles product management, user authentication, and order processing. Integrates secure payment handling and supports inventory tracking and API-based communication with the frontend. Emphasizes RESTful API design, database integration, and real-world e-commerce workflow implementation.
+                        </p>
+                        <ul class="project-tech-list">
+                            <li>Node.js</li>
+                            <li>Express</li>
+                            <li>REST API</li>
+                            <li>MySQL</li>
+                            <li>Vercel</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates & Achievements Section -->
+        <section id="certificates" class="achievements section reveal">
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <div class="credentials-layout">
+                <div class="certs-column">
+                    <h3><i class="fas fa-certificate"></i> Certifications</h3>
+                    <a href="assets/udemy1.pdf" target="_blank" class="cert-card glass-card cert-link">
+                        <div class="cert-badge"><i class="fas fa-play-circle"></i></div>
+                        <h4>ChatGPT Made Easy by Udemy</h4>
+                        <p>Practical AI Tools &amp; Prompt Engineering</p>
+                        <span class="cert-view">View Certificate <i class="fas fa-external-link-alt"></i></span>
+                    </a>
+                    <a href="assets/INfosys.pdf" target="_blank" class="cert-card glass-card cert-link">
+                        <div class="cert-badge"><i class="fas fa-microchip"></i></div>
+                        <h4>Computational Theory by Infosys</h4>
+                        <p>Theoretical Foundations of Computing</p>
+                        <span class="cert-view">View Certificate <i class="fas fa-external-link-alt"></i></span>
+                    </a>
+                    <a href="assets/udemy2.pdf" target="_blank" class="cert-card glass-card cert-link">
+                        <div class="cert-badge"><i class="fas fa-robot"></i></div>
+                        <h4>Master Generative AI by Udemy</h4>
+                        <p>Advanced AI &amp; Generative Models</p>
+                        <span class="cert-view">View Certificate <i class="fas fa-external-link-alt"></i></span>
+                    </a>
+                    <a href="assets/Cipherschool.pdf" target="_blank" class="cert-card glass-card cert-link">
+                        <div class="cert-badge"><i class="fas fa-code"></i></div>
+                        <h4>Cipher Schools</h4>
+                        <p>Data Structures and Algorithms using C++</p>
+                        <span class="cert-view">View Certificate <i class="fas fa-external-link-alt"></i></span>
+                    </a>
+                </div>
+
+                <div class="achievements-column">
+                    <h3><i class="fas fa-trophy"></i> Awards & Recognition</h3>
+                    <div class="achievement-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>HackerRank 3-Star Silver Badge</h4>
+                            <p>Achieved a 73-point Problem Solving score in C++, reflecting solid algorithmic thinking and hands-on coding expertise.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>Hackathon Finalist</h4>
+                            <p>Successfully shortlisted for the final round. Received valuable guidance from industry mentors, especially regarding cloud computing integration.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="resume section reveal flex-center">
+            <div class="resume-container glass-card text-center">
+                <h2 class="section-title">My Resume</h2>
+                <p>Want a hard copy of my professional timeline and skills?</p>
+                <div class="resume-actions">
+                    <a href="assets/Dhruvresume2025.pdf" target="_blank" class="btn btn-primary"><i class="fas fa-eye"></i> Preview Resume</a>
+                    <a href="assets/Dhruvresume2025.pdf" download="Dhruv_Karn_Resume.pdf" class="btn btn-outline"><i class="fas fa-download"></i> Download PDF</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section reveal">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-subtitle">Whether you have a question about my projects, want to collaborate, or just want to say hi, my inbox is always open.</p>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info glass-card">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:mainuddeen9565@gmail.com">mainuddeen9565@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Mobile</h4>
+                            <a href="tel:+919565204303">+91 9565204303</a>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://github.com/dhruvkarn64" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/dhruv-karn-7a56b3297/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form glass-card" onsubmit="event.preventDefault(); alert('Thank you for your message!');">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <a href="#home" class="footer-logo">&lt;Dhruv /&gt;</a>
+            <p>Designed and built by Dhruv Karn</p>
+            <div class="footer-socials">
+                <a href="https://github.com/dhruvkarn64" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/dhruv-karn-7a56b3297/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:mainuddeen9565@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Dhruv Karn. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="script.js"></script>
+</body>
+</html>
